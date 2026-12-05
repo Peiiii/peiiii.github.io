@@ -1,0 +1,152 @@
+:root {
+  color-scheme: light;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei",
+    sans-serif;
+  color: #193d2b;
+  background: #f8faf7;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+main {
+  max-width: 940px;
+  margin: auto;
+  padding: 54px 28px 72px;
+}
+header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 48px;
+}
+header img {
+  width: 52px;
+  height: 52px;
+}
+header strong {
+  font-size: 21px;
+}
+header small {
+  display: block;
+  color: #718477;
+  font-size: 12px;
+  margin-top: 4px;
+}
+h1 {
+  font-size: clamp(30px, 5vw, 48px);
+  line-height: 1.25;
+  letter-spacing: -1px;
+  margin: 0 0 20px;
+}
+h2 {
+  font-size: 21px;
+  margin: 34px 0 12px;
+}
+p,
+li {
+  font-size: 15px;
+  line-height: 1.9;
+  color: #465c4c;
+}
+a {
+  color: #185c39;
+  text-underline-offset: 4px;
+}
+nav {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-top: 28px;
+}
+.lead {
+  font-size: 18px;
+  max-width: 660px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 36px;
+}
+.card {
+  border: 1px solid #dce7dd;
+  background: white;
+  border-radius: 16px;
+  padding: 22px;
+}
+.card h2 {
+  font-size: 18px;
+  margin: 0 0 10px;
+}
+.badge {
+  display: inline-block;
+  border: 1px solid #cbdccc;
+  border-radius: 20px;
+  padding: 7px 13px;
+  font-size: 12px;
+  margin-bottom: 20px;
+  background: #edf5eb;
+}
+.note {
+  border-left: 3px solid #7aab87;
+  background: #eef5eb;
+  padding: 12px 18px;
+  border-radius: 0 8px 8px 0;
+}
+.meta {
+  font-size: 12px;
+  color: #7b8e7f;
+}
+.policy {
+  max-width: 790px;
+}
+.policy h1 {
+  font-size: 34px;
+}
+.policy h2 {
+  padding-top: 10px;
+  border-top: 1px solid #e0e8df;
+}
+.policy li {
+  margin-bottom: 9px;
+}
+.button {
+  display: inline-block;
+  background: #155b37;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-size: 14px;
+}
+.preview {
+  width: 100%;
+  border-radius: 16px;
+  margin-top: 35px;
+  border: 1px solid #d7e4d7;
+}
+footer {
+  border-top: 1px solid #d8e5d9;
+  margin-top: 46px;
+  padding-top: 20px;
+  font-size: 12px;
+  color: #77897b;
+}
+@media (max-width: 620px) {
+  main {
+    padding: 30px 20px;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  header {
+    margin-bottom: 36px;
+  }
+  h1 {
+    letter-spacing: -0.5px;
+  }
+}
