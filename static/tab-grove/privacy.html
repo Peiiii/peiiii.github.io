@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>隐私政策 — 标签林 · Tab Grove</title>
+    <title>Privacy — Tab Grove</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
@@ -11,104 +11,174 @@
       <header>
         <img src="icon.svg" alt="" />
         <div>
-          <strong>标签林 · Tab Grove</strong
+          <strong>Tab Grove · 标签林</strong
           ><small
-            ><a href="index.html">产品首页</a> ·
-            <a href="support.html">使用支持</a></small
+            ><a href="index.html">Home</a> ·
+            <a href="support.html">Support</a> ·
+            <a href="#zh">简体中文</a></small
           >
         </div>
       </header>
-      <h1>隐私政策</h1>
-      <p class="meta">生效与更新日期：2026 年 12 月 5 日</p>
-      <p>
-        本政策适用于 Chrome 应用商店发行的「标签林 · Tab
-        Grove」扩展。扩展的单一用途是整理打开的标签页、提供清理建议，并在用户操作后关闭或恢复标签。开发者为
-        Peiiii。
-      </p>
-      <h2>1. 扩展处理哪些数据</h2>
-      <ul>
-        <li>
-          <strong>标签页数据：</strong>当前可访问的非无痕 Chrome
-          窗口中标签的标题、网址、所在窗口和排列位置，以及当前使用、固定、播放和最近访问时间等状态。它们用于分组、展示、跳转和清理建议。
-        </li>
-        <li>
-          <strong>配置与认证信息：</strong
-          >你填写的语言偏好、模型接口、模型名称和 API Key。Key
-          用于向你选择的服务商认证请求，保存在当前浏览器配置的本机扩展存储，不写入
-          Chrome 同步存储。
-        </li>
-        <li>
-          <strong>关闭历史：</strong
-          >由你通过扩展关闭的页面标题、原始网址、位置、固定状态和关闭/恢复结果。历史仅保存在本机，最多保留
-          500 条，用于撤销和恢复。
-        </li>
-      </ul>
-      <p>
-        扩展不抓取网页正文、表单、聊天内容、密码或 Cookie，不使用 Chrome
-        浏览历史 API，不管理隐身窗口。
-      </p>
-      <h2>2. 本地整理与云端 AI</h2>
-      <p>
-        没有保存 AI 配置时，建议由本地规则生成。你在设置页保存并启用 AI
-        后，扩展会自动把标签标题、脱敏网址和使用状态直接发送给你填写的模型接口，用于分类和主题归并。保存前，设置页会明确说明该数据流。可随时暂停自动
-        AI。
+      <h1>Privacy policy</h1>
+      <p class="meta">
+        Updated December 10, 2026. Optional usage statistics apply starting with
+        version 0.4.0.
       </p>
       <p>
-        发送前会从网址去除查询参数、片段和内嵌用户名/密码。标题和网址路径本身仍可能含个人信息；请仅选择你信任的接口。API
-        Key 仅作为该接口请求的认证信息发送，不发送给开发者。
+        Tab Grove, developed by Peiiii, organizes open Chrome tabs and supports
+        user-requested closing, undo and restoration. No Tab Grove account is
+        required.
+      </p>
+      <h2>Tab data and local storage</h2>
+      <p>
+        Open-tab titles, URLs, window and position information,
+        active/pinned/audio states and last-accessed signals support
+        classification and navigation. Model settings, API keys, language
+        preferences and closing history are stored in the current browser
+        profile's local extension storage, not Chrome sync. History is limited
+        to 500 entries. The extension does not read page bodies, forms, cookies
+        or the Chrome browsing-history API, and excludes incognito windows.
+      </p>
+      <h2>Optional AI</h2>
+      <p>
+        After you save and enable AI, tab titles, sanitized URLs and usage
+        states are sent directly to the endpoint you choose for classification.
+        URL queries, fragments and embedded credentials are removed, but titles
+        and paths can still contain private information. Your API key
+        authenticates requests to your chosen provider; it is not sent to the
+        developer. Closing history and page bodies are not sent. You can pause
+        automatic AI anytime. Provider fees, retention and international
+        processing are governed by that provider's policies. Remote endpoints
+        use HTTPS; localhost and 127.0.0.1 may use HTTP. Without AI, local
+        suggestions work on your device.
+      </p>
+      <h2>Optional product usage statistics — off by default</h2>
+      <p>
+        Version 0.4.0 adds a separate, optional statistics control in Settings →
+        More settings. Upgrading or saving AI settings does not enable it. Only
+        after you click “Agree and enable statistics” does the extension
+        generate a random installation ID and a private random installation
+        credential.
       </p>
       <p>
-        允许的远程接口使用 HTTPS；本机 localhost / 127.0.0.1 服务可使用
-        HTTP。开发者不接收你的标签数据、Key
-        或模型回复。所选服务商的留存、训练及跨地区处理规则，由其隐私政策和你的账户设置决定。
+        The developer's service receives that installation ID, authentication
+        credential, UTC calendar date, extension version, random event ID, and
+        one of these fixed feature markers: statistics enabled, panel opened,
+        configuration ready, organization succeeded/failed, tabs closed, or tabs
+        restored. Repeated use of the same feature on the same UTC day is
+        combined. These pseudonymous records measure feature reliability,
+        consenting active installations and return visits. An installation is
+        not a verified person. Registered internal/test installations are
+        excluded from external reports.
       </p>
-      <h2>3. 数据用途与共享</h2>
       <p>
-        上述数据仅用于用户可见的标签整理、清理、撤销和恢复功能。开发者不出售数据，不用于广告、用户画像、信用评估、放贷或与本扩展核心用途无关的目的。扩展没有开发者分析埋点或广告服务。模型回复只作为分类数据校验和展示，不作为代码执行。
+        Statistics never include tab titles, URLs, page content, model endpoint
+        or key, provider responses, error text, closing history, email addresses
+        or device fingerprints. There is no advertising, sale of data, or
+        cross-site tracking. We do not store IP addresses in the application
+        database. The service runs on a developer-operated Singapore VPS hosted
+        by Alibaba Cloud; the hosting provider and network infrastructure
+        necessarily process connection metadata according to their policies. The
+        application and HTTPS proxy do not enable request-access logging.
       </p>
       <p>
-        Chrome 应用商店版不使用本机开发桥接。扩展更新通过 Chrome
-        应用商店提供，不上传关闭历史或本机运行记录。
+        Events are retained for at most 90 days. Installation credential hashes
+        and revocation records expire after 180 days without activity. Internal
+        exclusion markers are retained to avoid reclassifying the same test
+        installation. The server stores installation credential hashes, not
+        plaintext credentials. Transport uses HTTPS. Only authenticated
+        developer tools can obtain aggregate reports; raw installation IDs are
+        not returned in reports. Statistics are separate from Chrome Web Store's
+        own aggregate reports, which the developer cannot individually edit.
       </p>
-      <h2>4. 保存、删除与控制</h2>
-      <ul>
-        <li>你可以更换模型接口和 Key、删除已保存的 Key，或暂停自动 AI。</li>
-        <li>
-          关闭历史可逐批删除、全部删除或导出。导出文件由你自行保管和删除；恢复仅重新打开网址，无法恢复未保存表单等页面内部状态。
-        </li>
-        <li>
-          卸载扩展会由 Chrome
-          清除扩展本机存储；你另行导出的文件和模型服务商已收到的请求不随卸载删除。
-        </li>
-        <li>
-          可在 Chrome 扩展详情中限制站点访问。限制模型接口访问后，AI
-          调用可能失败，本地整理仍可使用。
-        </li>
-      </ul>
-      <h2>5. 权限说明</h2>
+      <h2>Turn off and delete</h2>
       <p>
-        <strong>tabs：</strong
-        >读取并管理打开的标签；<strong>storage：</strong>保存设置和本机关闭历史；<strong>sidePanel：</strong>提供右侧栏；<strong>alarms：</strong>合并更新、失败重试和访问时间信号检查；<strong>网络访问：</strong>调用用户配置的
-        HTTPS
-        模型接口或本机模型服务。为支持自定义模型接口，网络权限在安装时声明，保存设置时不再额外申请。
+        Choose “Turn off and delete statistics” in the same settings section.
+        New collection stops immediately, pending events are cleared, and
+        deletion of this installation's server events is requested. If offline,
+        the extension keeps only the state needed to retry deletion, shows that
+        deletion is pending, and retries when online. It does not silently
+        resume collection. Re-enabling after deletion creates a new identity. A
+        server revocation record prevents delayed requests from restoring
+        deleted events.
       </p>
-      <h2>6. 网站与政策变更</h2>
       <p>
-        本产品网站为静态页面，没有分析脚本或账号登录。托管服务商可能按其自身政策记录必要的技术访问日志。重大数据处理变化会更新本政策，并在适用情况下于扩展中作出说明。
+        Uninstalling clears local extension storage but cannot guarantee a final
+        server deletion request; server retention still applies. To delete
+        before uninstalling, turn statistics off while online first. You can
+        also contact support with the random installation ID shown in settings;
+        do not send the private credential or an API key. Opting out does not
+        affect tab management or AI features.
       </p>
-      <h2>7. 联系方式</h2>
+      <h2>Permissions and control</h2>
       <p>
-        开发者：Peiiii。可通过发布者公开支持邮箱
+        tabs reads and manages open tabs; storage keeps settings, local history
+        and optional statistics state; sidePanel provides the interface; alarms
+        supports organization, retries and pending statistics deletion. HTTPS
+        access supports the user-configured model endpoint and, only with
+        separate opt-in, the fixed statistics service. Network access is
+        declared at installation. No content scripts are injected. The Chrome
+        Web Store build has no Native Messaging host; local development bridge
+        updates are separate from the store distribution.
+      </p>
+      <h2>Other controls and changes</h2>
+      <p>
+        You can change or delete a saved model key, pause AI, restrict extension
+        site access, and export or delete local closing history. Restoring tabs
+        reopens their URLs and does not restore unsaved forms or page state.
+        Exported files and your model provider's records are not deleted by
+        uninstalling. This static product website has no analytics scripts or
+        account login; its host may process technical access metadata. Material
+        data-practice changes will be disclosed in the product and this policy,
+        and optional collection will remain subject to the stated choice.
+      </p>
+      <h2>Contact</h2>
+      <p>
+        Peiiii ·
         <a href="mailto:support@gitary.app?subject=Tab%20Grove%20Privacy"
           >support@gitary.app</a
-        >
-        联系，或查看
-        <a href="https://github.com/Peiiii">开发者公开主页</a>。请勿在反馈中发送
-        API Key、私人网址或未经脱敏的历史文件。
+        >. Do not send keys, private URLs or unredacted history in feedback.
       </p>
-      <footer>
-        本政策描述扩展的实际数据流。模型调用费用和服务条款由你选择的服务商提供。
-      </footer>
+      <section id="zh" lang="zh-CN">
+        <h1>简体中文说明</h1>
+        <p>
+          更新于 2026 年 12 月 10 日。0.4.0
+          起新增独立的可选使用统计，默认关闭，升级或保存 AI 配置不会自动开启。
+        </p>
+        <h2>标签与 AI</h2>
+        <p>
+          标签标题、网址、窗口位置和使用状态用于整理、展示、跳转、关闭与恢复；设置、API
+          Key、语言和最多 500 条关闭历史保存在本机，不使用 Chrome
+          同步。扩展不读取正文、表单、Cookie、Chrome
+          浏览历史，不管理无痕窗口。保存并启用 AI
+          后，标题、去除查询参数/片段/内嵌凭据的网址和使用状态直接发送给所选接口；标题和路径仍可能含私人信息。Key
+          仅用于该接口认证，开发者不接收标签内容、Key、模型回复或关闭历史。可随时暂停
+          AI；接口服务商的费用、留存和跨地区处理按其规则。
+        </p>
+        <h2>可选使用统计</h2>
+        <p>
+          在“设置 →
+          更多设置”主动同意后，才向开发者自管的新加坡服务器发送随机安装标识、安装认证凭据、UTC
+          日期、版本、随机事件 ID
+          和固定功能标记：开启统计、打开面板、配置就绪、整理成功/失败、关闭或恢复成功。同一天同一功能合并，不记录点击次数。用于分析参与统计的活跃安装、功能可靠性与回访；安装不等于真人，已登记内部安装排除在外部报告之外。
+        </p>
+        <p>
+          不收标签标题、网址、正文、接口地址/Key、模型回复、错误原文、历史、邮箱或设备指纹，不出售数据、不用于广告或跨站跟踪。服务器位于阿里云新加坡
+          VPS；基础设施会处理连接元数据，应用数据库不保存 IP，应用和 HTTPS
+          代理不开启请求访问日志。事件最多保留 90 天，安装认证哈希和撤回记录在
+          180
+          天无活动后清理，内部排除标记用于避免同一测试安装被重新归类。报告仅向认证维护者提供聚合结果。
+        </p>
+        <h2>关闭、删除与卸载</h2>
+        <p>
+          点击“关闭统计并删除数据”立即停止采集、清空队列并申请删除服务端事件；离线时提示删除待重试，仅保留删除所需状态，联网后自动重试，不恢复采集。删除完成后重新开启会生成新身份。卸载会清除本机数据，但不能保证发出最终删除请求，服务端仍按保留期清理；建议先联网关闭统计再卸载，也可通过设置显示的随机安装标识联系支持。拒绝统计不影响整理或
+          AI。
+        </p>
+        <p>
+          tabs/storage/sidePanel/alarms
+          分别用于标签管理、本机状态、侧栏和重试；网络权限在安装时声明，用于所填模型接口及主动同意后的固定统计服务。不注入网页。商店版无本机更新桥接。网站本身是无分析脚本的静态页。重要数据处理变更会在扩展与政策中说明。联系方式同上，请勿发送密钥或私人浏览记录。
+        </p>
+      </section>
     </main>
   </body>
 </html>
